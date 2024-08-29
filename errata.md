@@ -9,4 +9,4 @@
 
 | 頁  | 誤 | 正 |
 | ------------- | ------------- | ------------- |
-| p.371  | Fig.9-42 「.conversational」<br>![none](https://github.com/user-attachments/assets/fdb20b6b-cb9b-4236-92a9-0f180daee297) | Fig.9-42 「.conversational」<br>![conversational](https://github.com/user-attachments/assets/5280caad-f384-477d-8019-ad5eef27d6e7) |
+| p.371  | Fig. 9-42 「.conversational」<br>![none](https://github.com/user-attachments/assets/fdb20b6b-cb9b-4236-92a9-0f180daee297) | Fig. 9-42 「.conversational」<br>![conversational](https://github.com/user-attachments/assets/5280caad-f384-477d-8019-ad5eef27d6e7) |
